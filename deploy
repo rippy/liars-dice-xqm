@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+
+./cyberleague bot stage && ./cyberleague bot deploy

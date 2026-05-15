@@ -1,0 +1,7 @@
+{:bot/build-artifact "bot.py"
+ :bot/build-cmd nil
+ :bot/env "python-python3"
+ :bot/game "liars-dice"
+ :bot/id #uuid "019e1a61-f770-7352-8c6f-cc26b7900334"
+ :bot/name "xqm"
+ :bot/run-cmd "python3 bot.py"}

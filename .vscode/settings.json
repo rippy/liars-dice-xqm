@@ -1,0 +1,14 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "./cyberleague": true,
+        "/^python3 -m unittest -v$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "./t": true,
+        "python3 simulate\\.py": true,
+        "/home/deck/ws/src/github.com/rippy/cyberleague/liars-dice-xqm/.venv/bin/python": true,
+        ".venv/bin/python": true,
+        "./deploy": true
+    }
+}
